@@ -5,3 +5,6 @@ Stream theory is home to three extenions:
 
 Tutorials:
 * [[Queue Quickstart]]
+
+Guides:
+* [[Queue]]
