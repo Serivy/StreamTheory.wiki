@@ -4,7 +4,8 @@ Stream theory is home to three extenions:
 * [Channel Feed](https://www.twitch.tv/ext/eza2l5s25xqr0a66x0ey8ydnk81yw6)
 
 Tutorials:
-* [[Queue Quickstart]]
+* [[Queue Quickstart (Extension)]]
+* [[Queue Quickstart (Website)]]
 
 Guides:
 * [[Queue]]
