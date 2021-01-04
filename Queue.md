@@ -6,7 +6,8 @@ Goto the queue extension website for Bit Queue at https://www.twitch.tv/ext/49qu
 If you are not an affiliate you can use Queue https://www.twitch.tv/ext/5ul5ajg49sjyrc8ezab5qqv25fdscp which does not use bits.
 
 ## Broadcaster
-To create a queue, goto your Live Dashboard and enter the following details.
+To create a queue, goto your [Stream Manager's](https://dashboard.twitch.tv/stream-manager) 'Queue' quick actions and enter the following details.
+(The pop out can be accessed by replacing the version in the following url [https://dashboard.twitch.tv/popout/extension-live-configure/5ul5ajg49sjyrc8ezab5qqv25fdscp:VERSION](https://dashboard.twitch.tv/popout/extension-live-configure/5ul5ajg49sjyrc8ezab5qqv25fdscp:VERSION) )
 - The queue name the viewers will see.
 - Add fields for any custom information you want to get from your viewers. This will only be made avaliable to the streamer.
 - If bits are needed to join the queue, specify the quanity of bits that are needed.
